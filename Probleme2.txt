@@ -1,0 +1,63 @@
+Procédure dot_product(ps , v1 , v2 , n : reel)
+Début
+    ps=0
+
+    Pour (i allant de 1 à n) Faire
+
+        ps<-ps + (v1[i] * v2[i])
+        
+    FinFaire
+    
+Fin
+----------------------------------------------------------------------------------------
+
+Algorithme: OrthogonalitéDeDeuxVecteurs
+variables: ps,n v1,v2 :reel
+
+
+ecrire("saisir la valeur n")
+lire(n)
+
+Pour (i allant de 1 à n) Faire
+    ecrire("saisir v1")
+    lire(v1)
+    ecrire("saisir v2")
+    lire(v2)
+
+
+Appeler dot_product (ps , v1 , v2 , n : reel)
+
+
+Si (ps === 0) Alors
+
+    Afficher ("les deux vecteurs sont orthogonaux")
+    
+Sinon
+
+    Afficher("les deux vecteurs sont non orthogonaux")
+    
+Finsi
+    
+FinFaire
+
+
+
+
+
+Fin
+
+
+----------------------------------------------------------------------
+Fonction  dot_product(ps , v1 , v2 , n : reel) : retourne typeretour
+Début
+
+     ps=0
+
+    Pour (i allant de 1 à n) Faire
+
+        ps<-ps + (v1[i] * v2[i])
+        
+    FinFaire
+    
+    retourne ps
+Fin
